@@ -5,6 +5,7 @@ src/gatsby-types.d.ts
 .env
 .env.development
 .env.production
+yarn-error.log
 
 /storage/*
 !/storage/
