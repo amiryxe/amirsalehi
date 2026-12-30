@@ -10,7 +10,7 @@ const IndexPage = () => {
     <Layout>
       <MainBanner />
 
-      <div className="grid grid-cols-2">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div className="mt-6 flex flex-col">
           آی‌دی من در شبکه‌های اجتماعی مختلف:
           <b

@@ -84,7 +84,7 @@ export const InfiniteMovingCards = ({
                px-2 py-1 text-center dark:bg-slate-800 bg-slate-200"
             key={item.name}
           >
-            <span className="font-mono text-sm text-gray-400 font-normal">{item.title}</span>
+            <span className="font-mono text-sm text-slate-700 dark:text-slate-300 font-normal">{item.title}</span>
           </li>
         ))}
       </ul>

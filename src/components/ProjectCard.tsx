@@ -41,11 +41,11 @@ export default function ProjectCard({ project }: { project: any }) {
       </div>
 
       <div className="flex flex-1 flex-col gap-2 border-t border-gray-200 p-4 dark:border-gray-700">
-        <div className="flex items-center gap-2">
-          <span className="h-2 w-2 rounded-full" style={{ backgroundColor: accent }} />
-          <h2 className="text-lg font-bold">{title}</h2>
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: accent }} />
+          <h2 className="max-w-full shrink-0 text-lg font-bold break-words">{title}</h2>
           {url && (
-            <span className="ms-auto text-xs text-gray-500 dark:text-gray-400" dir="ltr">
+            <span className="ms-auto max-w-full text-xs text-gray-500 dark:text-gray-400 [overflow-wrap:anywhere]" dir="ltr">
               {domainOf(url)}
             </span>
           )}
@@ -58,8 +58,15 @@ export default function ProjectCard({ project }: { project: any }) {
             {tags.map((tag: string) => (
               <span
                 key={tag}
-                className="rounded-full border px-2 py-0.5 text-xs leading-5"
-                style={{ borderColor: `${accent}55`, color: accent, backgroundColor: `${accent}12` }}
+                className="rounded-full border px-2 py-0.5 text-xs leading-5 text-[color:var(--tag-color)] dark:text-[color:var(--tag-color-dark)]"
+                style={
+                  {
+                    borderColor: `${accent}55`,
+                    backgroundColor: `${accent}12`,
+                    '--tag-color': `color-mix(in srgb, ${accent} 45%, #0f172a)`,
+                    '--tag-color-dark': `color-mix(in srgb, ${accent} 45%, #ffffff)`,
+                  } as React.CSSProperties
+                }
               >
                 {tag}
               </span>

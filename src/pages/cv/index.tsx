@@ -7,11 +7,11 @@ import Layout from '../../components/layout'
 export default function CV() {
   return (
     <Layout>
-      <div className="flex gap-3">
+      <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
         <a
           href="/cv/amirsalehi-en-cv-aug-2026.pdf"
           target="_blank"
-          className="inline-block bg-lime-950 rounded-sm px-3 text-white mb-6"
+          className="inline-flex min-h-10 items-center justify-center bg-lime-950 rounded-sm px-3 py-2 text-white max-sm:w-full"
         >
           دانلود نسخه PDF رزومه | انگلیسی
         </a>
@@ -19,14 +19,14 @@ export default function CV() {
         <a
           href="/cv/amirsalehi-persian-cv-mordad-1405.pdf"
           target="_blank"
-          className="inline-block bg-lime-950 rounded-sm px-3 text-white mb-6"
+          className="inline-flex min-h-10 items-center justify-center bg-lime-950 rounded-sm px-3 py-2 text-white max-sm:w-full"
         >
           دانلود نسخه PDF رزومه | فارسی
         </a>
 
         <Link
           to="/cv/persian"
-          className="inline-block bg-lime-950 rounded-sm px-3 text-white mb-6"
+          className="inline-flex min-h-10 items-center justify-center bg-lime-950 rounded-sm px-3 py-2 text-white max-sm:w-full"
         >
           مشاهده رزومه فارسی
         </Link>
@@ -56,8 +56,8 @@ export default function CV() {
           </header>
 
           {/* Professional Summary */}
-          <section className="mb-6 p-2 rounded-lg border border-gray-200 print:bg-transparent print:border-none print:p-0">
-            <h2 className="text-xl font-semibold border-b border-gray-200 pb-1 print:border-b print:border-gray-200 print:text-black">
+          <section className="mb-6 p-2 rounded-lg border border-gray-200 dark:border-gray-700 print:bg-transparent print:border-none print:p-0">
+            <h2 className="text-xl font-semibold border-b border-gray-200 dark:border-gray-700 pb-1 print:border-b print:border-gray-200 print:text-black">
               Professional Summary
             </h2>
             <p className="mt-2 print:text-black">
@@ -70,10 +70,10 @@ export default function CV() {
 
           {/* Skills */}
           <section className="mb-6">
-            <h2 className="text-xl font-semibold border-b border-gray-200 pb-1 print:border-b print:border-gray-200 print:text-black">
+            <h2 className="text-xl font-semibold border-b border-gray-200 dark:border-gray-700 pb-1 print:border-b print:border-gray-200 print:text-black">
               Skills
             </h2>
-            <ul className="mt-2 grid grid-cols-4 gap-y-1 print:text-black">
+            <ul className="mt-2 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-4 gap-y-1 print:grid-cols-4 print:gap-x-0 print:text-black">
               <li>JavaScript</li>
               <li>TypeScript</li>
               <li>HTML5</li>
@@ -95,7 +95,7 @@ export default function CV() {
 
           {/* Work Experience */}
           <section className="mb-6">
-            <h2 className="text-xl font-semibold border-b border-gray-200 pb-1 print:border-b print:border-gray-200 print:text-black">
+            <h2 className="text-xl font-semibold border-b border-gray-200 dark:border-gray-700 pb-1 print:border-b print:border-gray-200 print:text-black">
               Work Experience
             </h2>
 
@@ -216,8 +216,8 @@ export default function CV() {
           </section>
 
           {/* Projects */}
-          <section className="mb-6 p-2 rounded-lg border border-gray-200 print:bg-transparent print:border-none print:p-0">
-            <h2 className="text-xl font-semibold border-b border-gray-200 pb-1 print:border-b print:border-gray-200 print:text-black">
+          <section className="mb-6 p-2 rounded-lg border border-gray-200 dark:border-gray-700 print:bg-transparent print:border-none print:p-0">
+            <h2 className="text-xl font-semibold border-b border-gray-200 dark:border-gray-700 pb-1 print:border-b print:border-gray-200 print:text-black">
               Projects
             </h2>
             <ul className="list-disc list-inside mt-2 print:text-black">
@@ -272,7 +272,7 @@ export default function CV() {
 
           {/* Education */}
           <section className="mb-6">
-            <h2 className="text-xl font-semibold border-b border-gray-200 pb-1 print:border-b print:border-gray-200 print:text-black">
+            <h2 className="text-xl font-semibold border-b border-gray-200 dark:border-gray-700 pb-1 print:border-b print:border-gray-200 print:text-black">
               Education
             </h2>
             <div className="mt-4">
@@ -291,7 +291,7 @@ export default function CV() {
 
           {/* Certificates */}
           <section className="mb-6">
-            <h2 className="text-xl font-semibold border-b border-gray-200 pb-1 print:border-b print:border-gray-200 print:text-black">
+            <h2 className="text-xl font-semibold border-b border-gray-200 dark:border-gray-700 pb-1 print:border-b print:border-gray-200 print:text-black">
               Certificates
             </h2>
             <div className="mt-4">
@@ -305,7 +305,7 @@ export default function CV() {
 
           {/* Languages */}
           <section className="mb-6">
-            <h2 className="text-xl font-semibold border-b border-gray-200 pb-1 print:border-b print:border-gray-200 print:text-black">
+            <h2 className="text-xl font-semibold border-b border-gray-200 dark:border-gray-700 pb-1 print:border-b print:border-gray-200 print:text-black">
               Languages
             </h2>
             <ul className="mt-2 grid grid-cols-2 gap-y-1 print:text-black">

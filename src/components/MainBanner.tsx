@@ -5,7 +5,7 @@ import { Skills } from './Skills'
 export default function MainBanner() {
   return (
     <div
-      className="relative isolate sm:px-12 px-4 flex max-sm:flex-col justify-between items-center max-sm:my-8"
+      className="relative isolate overflow-x-clip sm:px-12 px-4 flex max-sm:flex-col justify-between items-center max-sm:my-8"
     >
       <div className="flex flex-col sm:gap-5 gap-3 sm:w-[28rem] max-sm:text-center">
         <h1 className="sm:text-3xl text-xl">

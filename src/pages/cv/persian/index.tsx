@@ -11,9 +11,9 @@ export default function PersianCV() {
   return (
     <Layout>
       <div className="flex justify-center">
-        <div className="bg-white text-black p-4 w-[768px]">
+        <div className="bg-white text-black p-4 w-full max-w-[768px] print:w-[768px]">
           {/* Header */}
-          <header className="flex items-center justify-between">
+          <header className="flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4 print:flex-row print:items-center print:justify-between print:gap-0">
             <div className="flex gap-6 items-center">
               <div className="relative">
                 <StaticImage
@@ -30,11 +30,11 @@ export default function PersianCV() {
 
               <div>
                 <Logo className="w-28" />
-                <h2 className="leading-3 font-semibold text-sm">توسعه‌دهنده نرم‌افزارهای تحت وب</h2>
+                <h2 className="leading-6 font-semibold text-sm">توسعه‌دهنده نرم‌افزارهای تحت وب</h2>
               </div>
             </div>
 
-            <div className="text-left text-xs font-normal relative z-[2]">
+            <div className="max-sm:flex max-sm:flex-wrap max-sm:gap-x-4 max-sm:gap-y-1 text-xs font-normal relative z-[2] sm:text-left print:block print:text-left">
               {/* <h4 className="after:content-['■'] after:mr-1">متولد ۱۳۷۳</h4> */}
               <h4 className="after:content-['■'] after:mr-1">ساکن اصفهان</h4>
               {/* <h4 className="after:content-['■'] after:mr-1">متاهل</h4> */}
@@ -44,8 +44,8 @@ export default function PersianCV() {
           </header>
 
           {/* Contact info */}
-          <ul className="px-2 py-4 font-mono text-sm grid grid-cols-3" dir="ltr">
-            <li className="flex items-center gap-2">
+          <ul className="px-2 py-4 font-mono text-sm grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 md:gap-2 print:grid-cols-3 print:gap-0" dir="ltr">
+            <li className="flex min-w-0 items-center gap-2 [&>svg]:shrink-0 [&>a]:min-w-0 [&>a]:[overflow-wrap:anywhere]">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
@@ -63,7 +63,7 @@ export default function PersianCV() {
               <a href="tel:+989390483748">09390483748</a>
             </li>
 
-            <li className="flex items-center gap-2">
+            <li className="flex min-w-0 items-center gap-2 [&>svg]:shrink-0 [&>a]:min-w-0 [&>a]:[overflow-wrap:anywhere]">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
@@ -81,7 +81,7 @@ export default function PersianCV() {
               <a href="mailto:amiryxe@gmail.com">amiryxe@gmail.com</a>
             </li>
 
-            <li className="flex items-center gap-2">
+            <li className="flex min-w-0 items-center gap-2 [&>svg]:shrink-0 [&>a]:min-w-0 [&>a]:[overflow-wrap:anywhere]">
               <svg
                 width="24px"
                 height="24px"
@@ -101,7 +101,7 @@ export default function PersianCV() {
               </a>
             </li>
 
-            <li className="flex items-center gap-2">
+            <li className="flex min-w-0 items-center gap-2 [&>svg]:shrink-0 [&>a]:min-w-0 [&>a]:[overflow-wrap:anywhere]">
               <svg
                 width="22px"
                 height="22px"
@@ -122,7 +122,7 @@ export default function PersianCV() {
               </a>
             </li>
 
-            <li className="flex items-center gap-2">
+            <li className="flex min-w-0 items-center gap-2 [&>svg]:shrink-0 [&>a]:min-w-0 [&>a]:[overflow-wrap:anywhere]">
               <svg
                 fill="#000000"
                 width="24px"
@@ -137,7 +137,7 @@ export default function PersianCV() {
               </a>
             </li>
 
-            <li className="flex items-center gap-2">
+            <li className="flex min-w-0 items-center gap-2 [&>svg]:shrink-0 [&>a]:min-w-0 [&>a]:[overflow-wrap:anywhere]">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
@@ -177,7 +177,7 @@ export default function PersianCV() {
             </div>
 
             <div className="text-xs">
-              <div className="flex justify-between">
+              <div className="flex flex-col items-start gap-1 sm:flex-row sm:justify-between sm:gap-4 print:flex-row print:justify-between print:gap-0">
                 <h3 className="font-semibold">
                   :: توسعه‌دهنده فول‌استک در{' '}
                   <span className="font-extrabold">
@@ -185,7 +185,7 @@ export default function PersianCV() {
                   </span>
                 </h3>
 
-                <span className="border-b border-black border-dashed italic">
+                <span className="shrink-0 border-b border-black border-dashed italic sm:whitespace-nowrap">
                   تیر ۱۴۰۵ - اکنون
                 </span>
               </div>
@@ -206,7 +206,7 @@ export default function PersianCV() {
             </div>
 
             <div className="text-xs mt-4">
-              <div className="flex justify-between">
+              <div className="flex flex-col items-start gap-1 sm:flex-row sm:justify-between sm:gap-4 print:flex-row print:justify-between print:gap-0">
                 <h3 className="font-semibold">
                   :: توسعه‌دهنده ارشد فرانت‌اند در{' '}
                   <span className="font-extrabold">
@@ -214,7 +214,7 @@ export default function PersianCV() {
                   </span>
                 </h3>
 
-                <span className="border-b border-black border-dashed italic">
+                <span className="shrink-0 border-b border-black border-dashed italic sm:whitespace-nowrap">
                   مرداد ۱۴۰۴ - اردیبهشت ۱۴۰۵
                 </span>
               </div>
@@ -243,13 +243,13 @@ export default function PersianCV() {
             </div>
 
             <div className="text-xs mt-4">
-              <div className="flex justify-between">
+              <div className="flex flex-col items-start gap-1 sm:flex-row sm:justify-between sm:gap-4 print:flex-row print:justify-between print:gap-0">
                 <h3 className="font-semibold">
                   :: توسعه‌دهنده فول‌استک در{' '}
                   <span className="font-extrabold">گروه صنعتی انتخاب (اسنوا)</span>
                 </h3>
 
-                <span className="border-b border-black border-dashed italic">
+                <span className="shrink-0 border-b border-black border-dashed italic sm:whitespace-nowrap">
                   خرداد ۱۴۰۰ - خرداد ۱۴۰۴
                 </span>
               </div>
@@ -284,13 +284,13 @@ export default function PersianCV() {
             </div>
 
             <div className="text-xs mt-4">
-              <div className="flex justify-between">
+              <div className="flex flex-col items-start gap-1 sm:flex-row sm:justify-between sm:gap-4 print:flex-row print:justify-between print:gap-0">
                 <h3 className="font-semibold">
                   :: توسعه‌دهنده فرانت‌اند در{' '}
                   <span className="font-extrabold">شرکت آلما افزار</span>
                 </h3>
 
-                <span className="border-b border-black border-dashed italic">
+                <span className="shrink-0 border-b border-black border-dashed italic sm:whitespace-nowrap">
                   آذر ۱۳۹۷ - خرداد ۱۳۹۹
                 </span>
               </div>
@@ -329,13 +329,13 @@ export default function PersianCV() {
             </div>
 
             <div className="text-xs mt-4">
-              <div className="flex justify-between">
+              <div className="flex flex-col items-start gap-1 sm:flex-row sm:justify-between sm:gap-4 print:flex-row print:justify-between print:gap-0">
                 <h3 className="font-semibold">
                   :: توسعه‌دهنده فرانت‌اند در{' '}
                   <span className="font-extrabold">همکاری با یک تیم نرم‌افزاری</span>
                 </h3>
 
-                <span className="border-b border-black border-dashed italic">
+                <span className="shrink-0 border-b border-black border-dashed italic sm:whitespace-nowrap">
                   خرداد ۱۳۹۹ - اردیبهشت ۱۴۰۰
                 </span>
               </div>
@@ -367,12 +367,12 @@ export default function PersianCV() {
             </div>
 
             <div className="text-xs mt-4">
-              <div className="flex justify-between">
+              <div className="flex flex-col items-start gap-1 sm:flex-row sm:justify-between sm:gap-4 print:flex-row print:justify-between print:gap-0">
                 <h3 className="font-semibold">
                   :: توسعه‌دهنده فرانت‌اند <span className="font-extrabold">بصورت فریلنسر</span>
                 </h3>
 
-                <span className="border-b border-black border-dashed italic"></span>
+                <span className="shrink-0 border-b border-black border-dashed italic sm:whitespace-nowrap"></span>
               </div>
 
               <p className="text-justify mt-1 font-normal">
@@ -416,7 +416,7 @@ export default function PersianCV() {
               <El5 className="" width="90" height="20" />
             </div>
 
-            <ul className="grid grid-cols-4 print:text-black text-sm" dir="ltr">
+            <ul className="grid grid-cols-2 gap-x-4 gap-y-1 sm:grid-cols-3 md:grid-cols-4 md:gap-0 print:grid-cols-4 print:gap-0 print:text-black text-sm" dir="ltr">
               <li className="before:content-['■'] before:mr-1">TypeScript</li>
               <li className="before:content-['■'] before:mr-1">React.js</li>
               <li className="before:content-['■'] before:mr-1">GraphQL</li>

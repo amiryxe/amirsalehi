@@ -18,10 +18,6 @@ const menuItems = [
     path: '/projects',
   },
   {
-    title: 'ویدئوها',
-    path: '/videos',
-  },
-  {
     title: 'درباره من',
     path: '/about',
   },
@@ -82,8 +78,14 @@ export default function Header() {
           تماس با من
         </Link>
 
-        <button type="button" onClick={() => setIsMenuOpen(!isMenuOpen)} aria-label="باز کردن منو">
-          <Bars3Icon className="h-6 pr-1 hidden max-md:block" />
+        <button
+          type="button"
+          onClick={() => setIsMenuOpen(!isMenuOpen)}
+          aria-label="باز کردن منو"
+          aria-expanded={isMenuOpen}
+          className="inline-flex h-10 w-10 shrink-0 items-center justify-center -ml-2 md:hidden"
+        >
+          <Bars3Icon className="h-6 w-6" aria-hidden="true" />
         </button>
       </div>
 
